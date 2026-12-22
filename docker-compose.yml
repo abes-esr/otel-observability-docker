@@ -94,6 +94,7 @@ services:
     command:
       - "--transport=streamable-http"
       - "--address=0.0.0.0:8000"
+      - "--allowed-hosts=${MCP_GRAFANA_ALLOWED_HOSTS:-localhost:8000,127.0.0.1:8000}"
       - "--disable-write"
       - "--disable-admin"
     environment:
